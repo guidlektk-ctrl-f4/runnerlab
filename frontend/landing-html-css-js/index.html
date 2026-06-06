@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RunnerLab | Full Stack Project</title>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">R</span>
+        <span>RunnerLab</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#features">Funcionalidades</a></li>
+        <li><a href="#training">Entrenamiento</a></li>
+        <li><a href="#stats">Estadísticas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="tag">Full Stack Training App</p>
+
+        <h1>Controla tu progreso como runner y mejora cada semana</h1>
+
+        <p class="hero-description">
+          RunnerLab es una aplicación Full Stack pensada para registrar entrenamientos,
+          analizar métricas deportivas y visualizar la evolución del usuario.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#training" class="btn btn-primary">Registrar entrenamiento</a>
+          <a href="#features" class="btn btn-secondary">Ver funcionalidades</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>Resumen semanal</h2>
+
+        <div class="metric">
+          <span>Kilómetros</span>
+          <strong>24.5 km</strong>
+        </div>
+
+        <div class="metric">
+          <span>Ritmo medio</span>
+          <strong>5:42 / km</strong>
+        </div>
+
+        <div class="metric">
+          <span>Sesiones</span>
+          <strong>4</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-title">
+        <p class="tag">Características</p>
+        <h2>¿Qué tendrá RunnerLab?</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>Registro de entrenamientos</h3>
+          <p>Guarda distancia, duración, ritmo, fecha y notas de cada sesión.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Dashboard de progreso</h3>
+          <p>Visualiza kilómetros totales, ritmo medio y evolución semanal.</p>
+        </article>
+
+        <article class="feature-card">
+          <h3>Análisis de datos</h3>
+          <p>Prepara métricas para conectar con SQL, Power BI o gráficos internos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="training" class="section training-section">
+      <div class="section-title">
+        <p class="tag">Práctica JavaScript</p>
+        <h2>Registrar último entrenamiento</h2>
+      </div>
+
+      <form id="trainingForm" class="training-form">
+        <div class="form-group">
+          <label for="distance">Distancia en km</label>
+          <input type="number" id="distance" placeholder="Ej: 5" min="0" step="0.1" />
+        </div>
+
+        <div class="form-group">
+          <label for="duration">Duración en minutos</label>
+          <input type="number" id="duration" placeholder="Ej: 28" min="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Notas</label>
+          <textarea id="notes" placeholder="Ej: Rodaje suave, buenas sensaciones..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Guardar entrenamiento</button>
+      </form>
+
+      <div id="trainingResult" class="training-result hidden"></div>
+    </section>
+
+    <section id="stats" class="section">
+      <div class="section-title">
+        <p class="tag">Roadmap</p>
+        <h2>Stack que usaremos en el bootcamp</h2>
+      </div>
+
+      <div class="stack-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>FastAPI</span>
+        <span>MySQL</span>
+        <span>Angular</span>
+        <span>GitHub</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>RunnerLab · Proyecto Full Stack de Guillermo Salvador</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
